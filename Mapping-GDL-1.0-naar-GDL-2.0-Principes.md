@@ -13,3 +13,7 @@ Het GDL heeft bij haar start principes opgesteld om het uitwisselen van data in 
 | GDL.006 Lerend, iteratief werken naar business- en architectuurdoelen                                     | DP03 - Aanpasbaar raamwerk voor data space governance            | Dit GDL Principe was gericht op het ondersteunen van het samen onderzoeken en aanpassen van het datadelings initatie om de gezamenlijke doelen te bereiken. Dit gedachtegoed wordt onderkend in DP03 en DP06  |
 |                                                                                                           | DP06 - Stimulansen en synergieën tussen data space deelnemers    |                                                                                                                                                                                                               |
 |                                                                                                           |                                                                  |                                                                                                                                                                                                               |
+
+
+
+<img width="967" height="771" alt="Mapping GDL 1 0 naar GDL 2 0 Principes" src="https://github.com/user-attachments/assets/3b59f294-e038-419b-b376-f1861cd439ae" />
