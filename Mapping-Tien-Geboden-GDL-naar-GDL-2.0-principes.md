@@ -21,3 +21,6 @@ Het GDL heeft richtinggevende uitspraken opgesteld om het uitwisselen van data i
 |  | DP10 - Vaststellen van vertrouwen en security in data spaces  |  |
 | Principieel besluit voor data-deling | DP01 - Hergebruik van data  | Er moet een uitspraak zijn dat data in de use case buiten de eigen organisatie gebruikt mag worden.   |
 |  | DP10 - Vaststellen van vertrouwen en security in data spaces  |  |
+
+
+<img width="1029" height="1857" alt="Mapping Tien Geboden naar GDL 2 0 Principes  Presentatie vorm" src="https://github.com/user-attachments/assets/0a3fb06c-6ddd-492d-94b5-7557ec964a4f" />
