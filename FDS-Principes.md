@@ -15,3 +15,5 @@ De FDS  principes zijn:
 * FAIR principes 
 
 Wij hebben bij GDL beide groepen richtinggevende uitspraken gemodelleerd als Archimate principes. 
+
+<img width="1663" height="1335" alt="FDS Principes" src="https://github.com/user-attachments/assets/c2ca1f83-8af1-4121-81ee-793cab13c426" />
