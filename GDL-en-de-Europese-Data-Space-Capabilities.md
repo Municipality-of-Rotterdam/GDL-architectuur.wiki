@@ -1,3 +1,5 @@
 Het uitwisselen van data in samenwerkingsverbanden vraagt kennis en kunde op zowel het organisatorisch als het technische vlak. Het vermogen om het uitwisselen van data goed te in te richten is gemodelleerd als een Capability in lijn met de [Blauwdruk van het Data Spaces Support Centre](https://dssc.eu/space/BVE2/1071251457/Data+Spaces+Blueprint+v2.0+-+Home) (DSSC)  en de opvattingen van het [Federatief Datastelsel](https://federatief.datastelsel.nl/) (FDS). Wij sluiten aan bij de terminologie van het FDS hanteren het begrip [stelselfunctie](https://federatief.datastelsel.nl/kennisbank/stelselfuncties/) om capabilities te duiden.  
 
 De groepering in twee hoofdcategorieën  van organisatorische en technische stelselfuncties is overgenomen uit de referenties. Bron voor de specificatie van de organisatorische functies is het DSSC.  Bron voor de specificatie van de technische functies is het FDS. Wij nemen daarmee ook de toevoeging van de stelselfunctie kwaliteit van het FDS over in het GDL raamwerk. 
+
+<img width="1352" height="976" alt="Europese Data spaces  Capabilities " src="https://github.com/user-attachments/assets/4543d33a-9b66-4924-a334-1788ddd988b1" />
