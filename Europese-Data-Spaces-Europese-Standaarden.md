@@ -5,3 +5,5 @@ Verifiable Credentials (verifieerbare attesteringen) zijn digitale bewijzen van 
  Open Digital Rights Language is een taal voor het vastleggen van afspraken over gebruik van gegevens en diensten. Hiermee wordt duidelijk onder welke condities de data gebruikt kan worden.  
 
 DCAT is een RDF-vocabulaire die ontworpen is om de interoperabiliteit tussen op het web gepubliceerde datacatalogi te vergemakkelijken. DCAT stelt een dataprovider in staat om datasets en dataservices in een catalogus te beschrijven met behulp van een standaardmodel en vocabulaire dat het gebruik en de aggregatie van metadata uit meerdere catalogi vergemakkelijkt. 
+
+<img width="596" height="267" alt="Europese Data spaces Europese Standaarden" src="https://github.com/user-attachments/assets/db180d06-e275-4a5c-9378-693340f26982" />
