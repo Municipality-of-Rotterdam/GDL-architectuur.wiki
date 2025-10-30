@@ -6,5 +6,6 @@ Het [Grenzeloos Datalandschap](https://grenzeloosdatalandschap.nl/) (GDL) is een
 
 Per 1 december 2025 hebben de repository van de GDL-architectuur publiek beschikbaar gemaakt. Dit maakt het mogelijk voor collega-architecten in Zuid-Holland om hier kennis van te nemen en bij te dragen aan de doorontwikkeling ervan. 
 
+[Hoofdtekst](https://www.google.com)
 
 
