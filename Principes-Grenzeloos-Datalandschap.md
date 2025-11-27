@@ -1,4 +1,4 @@
-Bij de actualisering van de architectuur voor het Grenzeloos Datalandschap is ervoor gekozen om geen separate principes te formuleren. Wij zijn het GDL als verbijzonderde implementatie van drie bovenliggende architectuurkaders:
+Bij de actualisering van de architectuur voor het Grenzeloos Datalandschap is ervoor gekozen om geen separate principes te formuleren. Wij zien het GDL als verbijzonderde implementatie van drie bovenliggende architectuurkaders:
 
 * De [EU Dataspaces](https://dssc.eu/)
 * De principes van de [Generieke Digitale Infrastructuur](https://minbzk.github.io/gdi-gegevensuitwisseling/2.0/content/views/principesdetails.html), en
