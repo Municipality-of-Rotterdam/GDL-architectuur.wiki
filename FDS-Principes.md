@@ -5,7 +5,7 @@ De uitgangspunten zijn
 * Grip op Data 
 * Decentraal wat kan en centraal wat moet 
 * Afspraken boven (open) standaarden boven voorzieningen 
-* Data bij de bron 
+* Data bij de bron
 (gegevens worden in de bron beheerd en via een bijbehorend verstrekkingspunt verkregen op het moment dat ze nodig zijn.)
 * Vertrouwensraamwerk 
 
