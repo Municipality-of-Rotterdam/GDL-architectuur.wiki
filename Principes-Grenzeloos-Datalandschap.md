@@ -6,4 +6,5 @@ Bij de actualisering van de architectuur voor het Grenzeloos Datalandschap is er
 
 Een van de kernprincipes waarop onze ambitie rust, is "Data bij de Bron". Gegevens worden in de bron beheerd en via een bijbehorend verstrekkingspunt verkregen op het moment dat ze nodig zijn.
 
+
 <img width="651" height="411" alt="GDL 2 0 Principes" src="https://github.com/user-attachments/assets/7b5fe841-b703-4668-9aa8-77b0fd318d59" />
