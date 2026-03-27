@@ -5,10 +5,10 @@ De uitgangspunten zijn
 * Grip op Data 
 * Decentraal wat kan en centraal wat moet 
 * Afspraken boven (open) standaarden boven voorzieningen 
-* Data bij de bron 
+* Data bij de bron (gegevens worden in de bron beheerd en via een bijbehorend verstrekkingspunt verkregen op het moment dat ze nodig zijn.)
 * Vertrouwensraamwerk 
 
-De FDS  principes zijn: 
+De FDS principes zijn: 
 
 * De NORA Architectuurprincipes en in het bijzonder principe NAP10 Neem gegevens als fundament 
 * De vier ontwerpprincipes uit het Europese Position Paper Design Principles for Data Spaces. Deze zijn datasoevereiniteit, gelijk speelveld, zachte infrastructuur en publiek-private governance.  
